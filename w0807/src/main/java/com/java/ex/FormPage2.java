@@ -30,11 +30,11 @@ public class FormPage2 extends HttpServlet {
 		wr.println("</head>");
 		wr.println("<body>");
 		wr.println("<h2>학생성적</h2>");
-		wr.println("<p>이름 : "+name+"</p>");
-		wr.println("<p>국어 : "+kor+"</p>");
-		wr.println("<p>영어 : "+eng+"</p>");
-		wr.println("<p>수학 : "+math+"</p>");
-		wr.println("<p>합계 : "+total+"</p>");
+		wr.printf("<p>이름 : %s</p>\t",name);
+		wr.printf("<p>국어 : %s</p>\t",kor);
+		wr.printf("<p>영어 : %s</p>\t",eng);
+		wr.printf("<p>수학 : %s</p>\t",math);
+		wr.printf("<p>합계 : %d</p>\t",total);
 		wr.println("");
 		wr.println("</body>");
 		
