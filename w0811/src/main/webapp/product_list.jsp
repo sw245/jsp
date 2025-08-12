@@ -37,8 +37,18 @@
 				<th>쿠키 값</th>
 			</tr>
 			<%
+			
 				Cookie[] cookies = request.getCookies();
-				for(Cookie cookie : cookies){
+				if(cookies == null){		
+			%>
+			<tr>
+				<td colspan="2">
+					저장된 쿠키가 없습니다.		
+				</td>
+			</tr>		
+			<%
+				}else{
+					for(Cookie cookie : cookies){
 			%>
 			<tr>
 				<td>
@@ -48,6 +58,7 @@
 				<td><%= cookie.getValue() %></td>
 			</tr>
 			<%	
+					} 
 				}
 			%>
 			<tr>
